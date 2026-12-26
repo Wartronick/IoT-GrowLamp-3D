@@ -1,0 +1,19 @@
+# Credentials and device secrets (never commit)
+**/arduino_secrets.h
+arduino_secrets.h
+**/*Secret*Key*
+*Secret*Key*
+
+# Legacy sketch archives (may contain old credentials/configs)
+Code_Esp/*.zip
+Code_Esp/IoT_GrowLamp_jan23a/
+
+# SolidWorks lock/backup files
+~$*.SLD*
+~$*.sld*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

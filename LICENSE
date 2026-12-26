@@ -1,0 +1,48 @@
+# Dual License Notice
+
+This repository contains two distinct categories of assets with separate licenses:
+
+---
+
+## 1. 3D Mechanical Designs & STL/CAD Files (`STL/`, `STL Original/`, `SLD/`)
+**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**
+
+- **Upstream Design:** *Propagation station/planter* by **Mikolas Zuza**
+  - Original URL: https://www.printables.com/model/58220-propagation-stationplanter
+  - Upstream License: CC BY-NC 4.0
+- **Adapted / Remixed Parts:** Alexandre Domingues (SENAI CIC)
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format.
+- **Adapt** — remix, transform, and build upon the material.
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit to **Mikolas Zuza** (for the original Propagation station/planter) and **Alexandre Domingues** (for the IoT GrowLamp remix), provide a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may **not** use the 3D enclosure / STL files for commercial purposes.
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+---
+
+## 2. ESP32 Firmware & Documentation (`Code_Esp/IoT_GrowLamp_GitHub/`, `README.md`)
+**MIT License**
+
+Copyright (c) 2021-2026 Alexandre Domingues
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
